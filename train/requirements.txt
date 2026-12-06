@@ -18,7 +18,7 @@ anyio==4.15.1
     # via httpx
 attrs==26.1.0
     # via aiohttp
-certifi==2026.10.18
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -46,7 +46,7 @@ dill==0.4.1
     #   multiprocess
 evaluate==0.4.6
     # via -r requirements.in
-filelock==4.2.1
+filelock==4.3.0
     # via
     #   datasets
     #   huggingface-hub

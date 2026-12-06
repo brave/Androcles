@@ -38,7 +38,7 @@ botocore==1.43.108
     # via
     #   boto3
     #   s3transfer
-certifi==2026.10.18
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -75,7 +75,7 @@ distro==1.9.0
     # via langsmith
 evaluate==0.4.6
     # via -r requirements.in
-filelock==4.2.1
+filelock==4.3.0
     # via
     #   datasets
     #   huggingface-hub
@@ -170,15 +170,15 @@ langchain-protocol==0.0.19
     # via
     #   langchain-core
     #   langgraph-sdk
-langgraph==1.2.19
+langgraph==1.2.25
     # via langchain
 langgraph-checkpoint==4.3.1
     # via
     #   langgraph
     #   langgraph-prebuilt
-langgraph-prebuilt==1.1.0
+langgraph-prebuilt==1.1.3
     # via langgraph
-langgraph-sdk==0.4.11
+langgraph-sdk==0.4.14
     # via langgraph
 langsmith==0.14.4
     # via langchain-core
